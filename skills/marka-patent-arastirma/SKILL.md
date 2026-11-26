@@ -1,6 +1,6 @@
 ---
 name: marka-patent-arastirma
-description: 6769 sayılı Sınai Mülkiyet Kanunu (SMK), TÜRKPATENT resmî bülten yayım ve itiraz süreleri, YİDK kararının iptali, iltibas, tanınmış marka, hükümsüzlük ve tecavüz uyuşmazlıklarında imzala.net arşiviyle araştırma yöntemi.
+description: "6769 sayılı Sınai Mülkiyet Kanunu (SMK), TÜRKPATENT resmî bülten yayım ve itiraz süreleri, YİDK kararının iptali, iltibas, tanınmış marka, hükümsüzlük ve tecavüz uyuşmazlıklarında imzala.net arşiviyle araştırma yöntemi."
 ---
 
 # Marka, Patent ve Sınai Mülkiyet Araştırması
