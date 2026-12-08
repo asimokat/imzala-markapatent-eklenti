@@ -36,5 +36,6 @@ Bu skill; TÜRKPATENT Markalar / Tasarımlar / Patent Dairesi Başkanlığına s
 
 - Gerekçe paragrafı ile içtihat paragrafı ayrı durur. İçtihat cümlenin içine sıkıştırılmaz; hemen altında italik blok olarak verilir:
   > *Yargıtay 11. Hukuk Dairesi'nin GG.AA.YYYY tarihli ve YYYY/NNNN E., YYYY/NNNN K. sayılı kararı: "…kararın kendi metninden birebir alıntı…"*
-- `karar_getir` ile okunmamış ve `kunye_dogrula` ile doğrulanmamış hiçbir karar dilekçeye yazılmaz.
+- `karar_getir` ile okunmamış ve `kunye_dogrula` ile doğrulanmamış hiçbir karar dilekçeye yazılmaz; tırnak içi alıntılar `alinti_dogrula` ve tamamlanan taslak `metinden_atif_denetle` ile denetlenir.
+- **Sohbet ile resmî dilekçe ayrımı:** Kullanıcıya sohbette veya araştırma raporunda açıklama yaparken kullanılan kararları **imzala.net Türk İçtihat Arşivi'nden derlenen karar** etiketiyle (`https://imzala.net/karar/<documentId>` doğrulama bağlantısı ve resmî kaynak bağlantısıyla birlikte) göster; ancak TÜRKPATENT'e veya FSHHM'ye sunulacak resmî dilekçe ve `.udf` metnine ASLA `imzala.net` adı, URL (`https://...`) ya da `documentId` yazma.
 - FSHHM dava dilekçeleri (YİDK kararının iptali, hükümsüzlük, tecavüzün ref'i) UYAP'a sunulacağından `dilekce-yazimi` kurallarına uygun olarak `.udf` biçiminde de üretilebilir.
