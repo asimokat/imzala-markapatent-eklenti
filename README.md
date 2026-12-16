@@ -23,6 +23,7 @@ Eklentiyi Claude'un eklenti dizininden ekleyin. Bağlayıcı ilk kullanımda imz
 ## İçerdiği Skill'ler
 
 - `marka-patent-arastirma`: TÜRKPATENT bülten takvimi, 6769 s. SMK süre hesabı ve Yargıtay 11. HD / HGK / FSHHM içtihat araştırması yöntemi.
+- `mal-hizmet-ve-kullanim-defi`: WIPO MGS uyumlu Türkçe Nice mal ve hizmet listesi hazırlığı ile SMK m. 9 ve m. 19/2 ciddi kullanım def'i denetimi.
 - `yayina-ve-yidka-itiraz`: TÜRKPATENT nezdinde yayına itiraz dilekçesi, YİDK (Yeniden İnceleme ve Değerlendirme Kurulu) itirazı ve FSHHM'de YİDK kararının iptali / hükümsüzlük davası dilekçesi yazım kuralları.
 
 ## Ne gönderir, ne saklar

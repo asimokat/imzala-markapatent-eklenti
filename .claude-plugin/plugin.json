@@ -1,8 +1,8 @@
 {
   "name": "imzala-markapatent",
   "displayName": "imzala Marka, Patent & Türk İçtihat Arşivi",
-  "version": "0.1.4",
-  "description": "GÜNLÜK GÜNCELLENİR, HEP TAZE. Marka ve patent vekilleri ile FSHHM avukatları için TÜRKPATENT Resmî Bültenleri (919 bülten + 6769 s. SMK yayına itiraz süreleri + tam metin araması) ve 11,6 milyonluk içtihat arşivini (Yargıtay 11. HD, HGK, FSHHM, BAM) Claude'a bağlar; marka/patent araştırması ve yayına/YİDK'ya itiraz yazımı için iki skill içerir.",
+  "version": "0.2.0",
+  "description": "GÜNLÜK GÜNCELLENİR, HEP TAZE. Marka ve patent vekilleri ile FSHHM avukatları için imzala TÜRKPATENT Resmî Bültenleri (6769 s. SMK yayına itiraz süreleri + tam metin araması), WIPO MGS Türkçe mal/hizmet tablosu ve 11,7 milyonluk içtihat arşivini (Yargıtay 11. HD, HGK, FSHHM, BAM) Claude'a bağlar; bülten/içtihat araştırması, mal-hizmet/ciddi kullanım def'i ve yayına/YİDK'ya itiraz yazımı becerileri içerir.",
   "author": {
     "name": "imzala"
   },
@@ -19,5 +19,5 @@
     "içtihat",
     "imzala"
   ],
-  "icon": "./assets/imzala-markapatent-512.png"
+  "icon": "./.claude-plugin/icon.png"
 }

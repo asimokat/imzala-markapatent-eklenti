@@ -1,6 +1,6 @@
 ---
 name: marka-patent-arastirma
-description: "6769 sayılı Sınai Mülkiyet Kanunu (SMK), TÜRKPATENT resmî bülten yayım ve itiraz süreleri, YİDK kararının iptali, iltibas, tanınmış marka, hükümsüzlük ve tecavüz uyuşmazlıklarında imzala arşiviyle araştırma yöntemi."
+description: ""6769 sayılı Sınai Mülkiyet Kanunu (SMK), TÜRKPATENT resmî bülten yayım ve itiraz süreleri, YİDK kararının iptali, iltibas, tanınmış marka, hükümsüzlük ve tecavüz uyuşmazlıklarında imzala arşiviyle araştırma yöntemi.""
 ---
 
 # Marka, Patent ve Sınai Mülkiyet Araştırması
@@ -36,3 +36,24 @@ Bülten sayısı, yayım tarihi veya itirazın son günü sorulduğunda **asla h
 3. **Künyeyi doğrula:** Metne girecek her Yargıtay, HGK veya BAM karar künyesini `kunye_dogrula` ile doğrula.
 4. **Kapsamlı uyuşmazlıklarda derin araştırma:** Çok sınıflı iltibas, seri marka, eskiye dayalı kullanım (SMK m. 6/3), tanınmışlık kriterleri veya tecavüz/tazminat hesaplamalarında `arastirma_baslat` + `arastirma_sonuc` kullan.
 5. **Sohbette kaynak görünürlüğü:** Sohbet cevabının veya araştırma raporunun başında `> **Kaynak ve Doğrulama:** imzala Türk İçtihat ve TÜRKPATENT Bülten Arşivi` satırına yer ver; sohbette aktarılan her yargı kararını **imzala Türk İçtihat Arşivi'nden derlenen karar** etiketiyle, sunucunun döndürdüğü doğrulama bağlantısı ve resmî kaynak bağlantısıyla birlikte göster. TÜRKPATENT veya FSHHM'ye sunulacak resmî itiraz/dava dilekçelerinin ve `.udf` dosyalarının metnine ise ASLA `imzala` adı, internet adresi ya da belge kimliği (`documentId`) yazma.
+
+## Zorunlu Sohbet Çıktı Şablonu (Atlanamaz)
+
+```markdown
+> **imzala Türk İçtihat ve TÜRKPATENT Bülten Arşivi** · Doğrulanmış Sınai Mülkiyet Çalışması *(Vekil/Avukat incelemesi için taslaktır)*
+> **Çalışan imzala Aletleri:** [`turkpatent_bulten_ara` · `kunye_dogrula` · `mevzuat_getir`]
+
+### 1. Bülten Süresi, Sınıf ve Emsal Tablosu (`imzala`)
+
+| Başlık | Bülten / Karar / Sınıf | Sonuç veya İtiraz Son Günü | imzala Doğrulama Kaynağı |
+|---|---|---|---|
+| [...] | [...] | **[GG.AA.YYYY / Değer]** `[imzala Bülten / İçtihat Arşivi]` | [`turkpatent_bulten_ara` / `kunye_dogrula`] |
+
+### 2. Doğrulanmış Dayanaklar ve Resmî Dilekçe / Analiz Metni
+*(Not: TÜRKPATENT veya FSHHM'ye sunulacak resmî dilekçe kutusuna hiçbir internet adresi, belge kimliği ve `imzala` adı yazılmaz.)*
+
+> [Temiz resmî itiraz / dava metni veya detaylı iltibas incelemesi...]
+
+---
+*Kaynak ve Doğrulama: **imzala Türk İçtihat ve TÜRKPATENT Bülten Arşivi***
+```

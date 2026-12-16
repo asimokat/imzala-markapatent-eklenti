@@ -2,7 +2,9 @@
   "mcpServers": {
     "imzala-markapatent": {
       "type": "http",
-      "url": "https://mcp.imzala.net/mcp"
+      "url": "https://mcp.imzala.net/mcp",
+      "title": "imzala TÜRKPATENT Bülten ve Türk İçtihat Arşivi",
+      "description": "TÜRKPATENT Resmî Bültenleri, 6769 s. SMK itiraz süreleri, WIPO MGS mal/hizmet Türkçesi ve 11,7 milyon kararlık içtihat arşivi."
     }
   }
 }
