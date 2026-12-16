@@ -1,7 +1,7 @@
 {
   "name": "imzala-markapatent",
   "displayName": "imzala Marka, Patent & Türk İçtihat Arşivi",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "GÜNLÜK GÜNCELLENİR, HEP TAZE. Marka ve patent vekilleri ile FSHHM avukatları için imzala TÜRKPATENT Resmî Bültenleri (6769 s. SMK yayına itiraz süreleri + tam metin araması), WIPO MGS Türkçe mal/hizmet tablosu ve 11,7 milyonluk içtihat arşivini (Yargıtay 11. HD, HGK, FSHHM, BAM) Claude'a bağlar; bülten/içtihat araştırması, mal-hizmet/ciddi kullanım def'i ve yayına/YİDK'ya itiraz yazımı becerileri içerir.",
   "author": {
     "name": "imzala"

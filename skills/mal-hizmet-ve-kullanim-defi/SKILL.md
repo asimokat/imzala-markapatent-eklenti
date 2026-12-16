@@ -1,7 +1,6 @@
 ---
 name: mal-hizmet-ve-kullanim-defi
 description: "Marka başvurusu ve sınırlandırmalarda WIPO MGS kabul gören Türkçe Nice mal ve hizmet listesini hazırlar; 6769 s. SMK m.9 ve m.19/2 kapsamında 5 yıllık ciddi kullanım ispatı def'i ve delil değerlendirmesini imzala arşiviyle yürütür."
-argument-hint: "[sektör/ürün açıklaması veya mesnet marka tescil tarihi]"
 ---
 
 # imzala WIPO MGS Mal/Hizmet Listesi ve SMK m. 19/2 Ciddi Kullanım Def'i
@@ -12,7 +11,6 @@ argument-hint: "[sektör/ürün açıklaması veya mesnet marka tescil tarihi]"
 
 ## Zorunlu Sohbet Çıktı Şablonu (Atlanamaz)
 
-```markdown
 > **imzala Türk İçtihat ve TÜRKPATENT Bülten Arşivi** · Mal/Hizmet Listesi ve Ciddi Kullanım İncelemesi *(Vekil/Avukat incelemesi için taslaktır)*
 > **Çalışan imzala Aletleri:** [`mal_hizmet_turkcesi` · `mevzuat_getir` · `kunye_dogrula` / `madde_haritasi`]
 
@@ -27,4 +25,3 @@ argument-hint: "[sektör/ürün açıklaması veya mesnet marka tescil tarihi]"
 
 ---
 *Kaynak ve Doğrulama: **imzala Türk İçtihat ve TÜRKPATENT Bülten Arşivi***
-```

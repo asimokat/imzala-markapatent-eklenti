@@ -17,7 +17,7 @@ Bülten sayısı, yayım tarihi veya itirazın son günü sorulduğunda **asla h
 - **Resmî Patent ve Faydalı Model Bülteni (`tur="patent"`):** 6769 s. SMK m. 97/2 uyarınca patent verilmesi kararının Bültende yayımlanmasından itibaren **6 ay** (SMK m. 96/2 araştırma raporu yayımından inceleme talebi/üçüncü kişi görüşü süresi: **3 ay**).
 - **Resmî İlanen Tebligat Bülteni (`tur="ilanen-tebligat"`):** 7201 s. Tebligat Kanunu m. 31 ve SMK m. 160 uyarınca son ilan tarihinden itibaren **7 gün sonra** tebliğ edilmiş sayılır; üzerine işlem türüne göre kanuni itiraz süresi (2 ay) eklenir.
 
-**Kritik Usul Kuralı:** TÜRKPATENT nezdindeki idari itiraz süreleri idari süre olup **adli tatile (HMK m. 102-104) tabi değildir**; Temmuz-Ağustos aylarında işlemeye ve sona ermeye devam eder. Yalnızca son gün Cumartesi, Pazar veya ulusal/dini bayram tatiline rastlarsa izleyen ilk iş günü mesai bitimine uzar (`turkpatent_bulten_ara` bu tatil kaydırmasını otomatik hesaplayarak verir). Buna karşılık YİDK kararının iptali davası süresi (tebliğden itibaren 2 ay, 5000 s.K. m. 15/C) mahkeme nezdinde hak düşürücü dava açma süresi olduğundan HMK hükümlerine tabidir.
+**Kritik Usul Kuralı:** TÜRKPATENT nezdindeki idari itiraz süreleri idari süre olup **adli tatile (HMK m. 102-104) tabi değildir**; Temmuz-Ağustos aylarında işlemeye ve sona ermeye devam eder. Yalnızca son gün Cumartesi, Pazar veya ulusal/dini bayram tatiline rastlarsa izleyen ilk iş günü mesai bitimine uzar (`turkpatent_bulten_ara` bu tatil kaydırmasını otomatik hesaplayarak verir). Buna karşılık YİDK kararının iptali davası süresi (tebliğden itibaren 2 ay, 5000 sayılı Kanun m. 15/C) mahkeme nezdinde hak düşürücü dava açma süresi olduğundan HMK hükümlerine tabidir.
 
 ## 2. İçtihat Araştırması (Yargıtay 11. HD, HGK ve FSHHM)
 
@@ -35,11 +35,10 @@ Bülten sayısı, yayım tarihi veya itirazın son günü sorulduğunda **asla h
    - **Ortalama tüketicinin** algısını ve görsel/işitsel/anlamsal benzerlik değerlendirmesini metinden kontrol et.
 3. **Künyeyi doğrula:** Metne girecek her Yargıtay, HGK veya BAM karar künyesini `kunye_dogrula` ile doğrula.
 4. **Kapsamlı uyuşmazlıklarda derin araştırma:** Çok sınıflı iltibas, seri marka, eskiye dayalı kullanım (SMK m. 6/3), tanınmışlık kriterleri veya tecavüz/tazminat hesaplamalarında `arastirma_baslat` + `arastirma_sonuc` kullan.
-5. **Sohbette kaynak görünürlüğü:** Sohbet cevabının veya araştırma raporunun başında `> **Kaynak ve Doğrulama:** imzala Türk İçtihat ve TÜRKPATENT Bülten Arşivi` satırına yer ver; sohbette aktarılan her yargı kararını **imzala Türk İçtihat Arşivi'nden derlenen karar** etiketiyle, sunucunun döndürdüğü doğrulama bağlantısı ve resmî kaynak bağlantısıyla birlikte göster. TÜRKPATENT veya FSHHM'ye sunulacak resmî itiraz/dava dilekçelerinin ve `.udf` dosyalarının metnine ise ASLA `imzala` adı, internet adresi ya da belge kimliği (`documentId`) yazma.
+5. **Sohbette kaynak görünürlüğü:** Sohbet cevabının veya araştırma raporunun başında `> **Kaynak ve Doğrulama:** imzala Türk İçtihat ve TÜRKPATENT Bülten Arşivi` satırına yer ver; sohbette aktarılan her yargı kararını **imzala Türk İçtihat Arşivi'nden derlenen karar** etiketiyle, sunucunun döndürdüğü doğrulama bağlantısı ve resmî kaynak bağlantısıyla birlikte göster. TÜRKPATENT veya FSHHM'ye sunulacak resmî itiraz/dava dilekçelerinin ve UDF dosyalarının metnine ise ASLA `imzala` adı, internet adresi ya da belge kimliği (`documentId`) yazma.
 
 ## Zorunlu Sohbet Çıktı Şablonu (Atlanamaz)
 
-```markdown
 > **imzala Türk İçtihat ve TÜRKPATENT Bülten Arşivi** · Doğrulanmış Sınai Mülkiyet Çalışması *(Vekil/Avukat incelemesi için taslaktır)*
 > **Çalışan imzala Aletleri:** [`turkpatent_bulten_ara` · `kunye_dogrula` · `mevzuat_getir`]
 
@@ -47,7 +46,7 @@ Bülten sayısı, yayım tarihi veya itirazın son günü sorulduğunda **asla h
 
 | Başlık | Bülten / Karar / Sınıf | Sonuç veya İtiraz Son Günü | imzala Doğrulama Kaynağı |
 |---|---|---|---|
-| [...] | [...] | **[GG.AA.YYYY / Değer]** `[imzala Bülten / İçtihat Arşivi]` | [`turkpatent_bulten_ara` / `kunye_dogrula`] |
+| [...] | [...] | **[GG/AA/YYYY / Değer]** `[imzala Bülten / İçtihat Arşivi]` | [`turkpatent_bulten_ara` / `kunye_dogrula`] |
 
 ### 2. Doğrulanmış Dayanaklar ve Resmî Dilekçe / Analiz Metni
 *(Not: TÜRKPATENT veya FSHHM'ye sunulacak resmî dilekçe kutusuna hiçbir internet adresi, belge kimliği ve `imzala` adı yazılmaz.)*
@@ -56,4 +55,3 @@ Bülten sayısı, yayım tarihi veya itirazın son günü sorulduğunda **asla h
 
 ---
 *Kaynak ve Doğrulama: **imzala Türk İçtihat ve TÜRKPATENT Bülten Arşivi***
-```

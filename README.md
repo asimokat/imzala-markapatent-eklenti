@@ -1,4 +1,4 @@
-# imzala.net Marka & Patent — Claude Plugin
+# imzala Marka & Patent — Claude Plugin
 
 **GÜNLÜK GÜNCELLENİR, HEP TAZE.** Marka ve patent vekilleri ile fikrî ve sınaî haklar avukatları için **TÜRKPATENT Resmî Bültenleri** (Marka, Tasarım, Patent ve Faydalı Model, Coğrafi İşaret, İlanen Tebligat) ve **11,6 milyonluk Türk yargı arşivi** (Yargıtay 11. Hukuk Dairesi, Hukuk Genel Kurulu, Bölge Adliye Mahkemeleri FSHHD ve Fikrî ve Sınaî Haklar Hukuk/Ceza Mahkemeleri) bağlayıcısı.
 

@@ -10,7 +10,7 @@ Bu skill; TÜRKPATENT Markalar / Tasarımlar / Patent Dairesi Başkanlığına s
 ## 1. Bülten Künyesi ve Süre Denetimi (Zorunlu İlk Adım)
 
 İtiraz dilekçesine başlamadan önce bülten numarasını `turkpatent_bulten_ara` ile sorgula:
-- Bültenin **resmî yayım tarihini** (`GG.AA.YYYY`),
+- Bültenin **resmî yayım tarihini** (`GG/AA/YYYY`),
 - 6769 s. SMK uyarınca **itirazın son gününü** (tatil kaydırması dahil) doğrula ve dilekçenin "Süresinde İtiraz" bölümüne bülten sayısı ve yayım tarihiyle birlikte yaz.
 
 ## 2. TÜRKPATENT Yayına İtiraz / YİDK İtiraz Dilekçesi İskeleti
@@ -35,14 +35,13 @@ Bu skill; TÜRKPATENT Markalar / Tasarımlar / Patent Dairesi Başkanlığına s
 ## 3. İçtihat Kullanımı ve Alıntı Kuralı
 
 - Gerekçe paragrafı ile içtihat paragrafı ayrı durur. İçtihat cümlenin içine sıkıştırılmaz; hemen altında italik blok olarak verilir:
-  > *Yargıtay 11. Hukuk Dairesi'nin GG.AA.YYYY tarihli ve YYYY/NNNN E., YYYY/NNNN K. sayılı kararı: "…kararın kendi metninden birebir alıntı…"*
+  > *Yargıtay 11. Hukuk Dairesi'nin GG/AA/YYYY tarihli ve YYYY/NNNN E., YYYY/NNNN K. sayılı kararı: "…kararın kendi metninden birebir alıntı…"*
 - `karar_getir` ile okunmamış ve `kunye_dogrula` ile doğrulanmamış hiçbir karar dilekçeye yazılmaz; tırnak içi alıntılar `alinti_dogrula` ve tamamlanan taslak `metinden_atif_denetle` ile denetlenir.
-- **Sohbet ile resmî dilekçe ayrımı:** Kullanıcıya sohbette veya araştırma raporunda açıklama yaparken kullanılan kararları **imzala Türk İçtihat Arşivi'nden derlenen karar** etiketiyle (sunucunun döndürdüğü doğrulama bağlantısı ve resmî kaynak bağlantısıyla birlikte) göster; ancak TÜRKPATENT'e veya FSHHM'ye sunulacak resmî dilekçe ve `.udf` metnine ASLA `imzala` adı, internet adresi ya da belge kimliği (`documentId`) yazma.
-- FSHHM dava dilekçeleri (YİDK kararının iptali, hükümsüzlük, tecavüzün ref'i) UYAP'a sunulacağından `dilekce-yazimi` kurallarına uygun olarak `.udf` biçiminde de üretilebilir.
+- **Sohbet ile resmî dilekçe ayrımı:** Kullanıcıya sohbette veya araştırma raporunda açıklama yaparken kullanılan kararları **imzala Türk İçtihat Arşivi'nden derlenen karar** etiketiyle (sunucunun döndürdüğü doğrulama bağlantısı ve resmî kaynak bağlantısıyla birlikte) göster; ancak TÜRKPATENT'e veya FSHHM'ye sunulacak resmî dilekçe ve UDF metnine ASLA `imzala` adı, internet adresi ya da belge kimliği (`documentId`) yazma.
+- FSHHM dava dilekçeleri (YİDK kararının iptali, hükümsüzlük, tecavüzün ref'i) UYAP'a sunulacağından `dilekce-yazimi` kurallarına uygun olarak UDF biçiminde de üretilebilir.
 
 ## Zorunlu Sohbet Çıktı Şablonu (Atlanamaz)
 
-```markdown
 > **imzala Türk İçtihat ve TÜRKPATENT Bülten Arşivi** · Doğrulanmış Sınai Mülkiyet Çalışması *(Vekil/Avukat incelemesi için taslaktır)*
 > **Çalışan imzala Aletleri:** [`turkpatent_bulten_ara` · `kunye_dogrula` · `mevzuat_getir`]
 
@@ -50,7 +49,7 @@ Bu skill; TÜRKPATENT Markalar / Tasarımlar / Patent Dairesi Başkanlığına s
 
 | Başlık | Bülten / Karar / Sınıf | Sonuç veya İtiraz Son Günü | imzala Doğrulama Kaynağı |
 |---|---|---|---|
-| [...] | [...] | **[GG.AA.YYYY / Değer]** `[imzala Bülten / İçtihat Arşivi]` | [`turkpatent_bulten_ara` / `kunye_dogrula`] |
+| [...] | [...] | **[GG/AA/YYYY / Değer]** `[imzala Bülten / İçtihat Arşivi]` | [`turkpatent_bulten_ara` / `kunye_dogrula`] |
 
 ### 2. Doğrulanmış Dayanaklar ve Resmî Dilekçe / Analiz Metni
 *(Not: TÜRKPATENT veya FSHHM'ye sunulacak resmî dilekçe kutusuna hiçbir internet adresi, belge kimliği ve `imzala` adı yazılmaz.)*
@@ -59,4 +58,3 @@ Bu skill; TÜRKPATENT Markalar / Tasarımlar / Patent Dairesi Başkanlığına s
 
 ---
 *Kaynak ve Doğrulama: **imzala Türk İçtihat ve TÜRKPATENT Bülten Arşivi***
-```
