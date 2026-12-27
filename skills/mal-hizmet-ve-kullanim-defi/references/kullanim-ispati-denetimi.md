@@ -26,7 +26,7 @@ Beş yılın hangi tarihten geriye sayıldığı, uyuşmazlığın bulunduğu ye
 4. Çıkan gün, itiraz edilen başvurunun başvuru veya rüçhan tarihinden önceyse kullanım ispatı istenebilir.
 5. Kullanım dönemini başlangıç ve bitiş tarihiyle yaz: başvuru veya rüçhan tarihinden geriye beş yıl.
 
-**Örnek (uydurma veri).** Dayanak marka 12.03.2018'de tescil edilmiş, itiraz edilen başvuru 20.05.2024'te yapılmış, rüçhan yok. Beş yıl 12.03.2023'te dolmuştur; bu tarih başvurudan önce olduğundan kullanım ispatı istenebilir. Aranacak dönem 20.05.2019 ile 20.05.2024 arasıdır. 2025 tarihli bir fatura bu dönemi kanıtlamaz.
+**Örnek (uydurma veri).** Dayanak marka 12/03/2018'de tescil edilmiş, itiraz edilen başvuru 20/05/2024'te yapılmış, rüçhan yok. Beş yıl 12/03/2023'te dolmuştur; bu tarih başvurudan önce olduğundan kullanım ispatı istenebilir. Aranacak dönem 20/05/2019 ile 20/05/2024 arasıdır. 2025 tarihli bir fatura bu dönemi kanıtlamaz.
 
 ## 3. Delil kontrol listesi
 
@@ -39,7 +39,7 @@ Yönetmelik madde 30 delilin kullanımın **niteliğini, yerini, zamanını, kap
 | Ambalaj, etiket, fotoğraf | [Tarih nasıl kanıtlanıyor] | [...] | [...] | [...] | [...] | [...] |
 | Gümrük beyannamesi | [...] | [İthalat ya da ihracat] | [...] | [...] | [...] | [...] |
 | Reklam, ilan, fuar | [...] | [...] | [...] | [...] | [Harcama, erişim] | [...] |
-| İnternet satış kaydı | [Arşiv tarihi] | [Türkçe site, Türkiye'ye teslimat] | [...] | [...] | [Sipariş sayısı] | [...] |
+| Çevrim içi satış kaydı | [Arşiv tarihi] | [Türkçe satış sayfası, Türkiye'ye teslimat] | [...] | [...] | [Sipariş sayısı] | [...] |
 
 - Fatura ürün koduyla kesilmişse kodu markaya bağlayan kataloğu yanına koy.
 - Belgede markanın geçtiği yeri işaretle ve her belgenin hangi olguyu kanıtladığını gösteren ayrıntılı bir delil listesi hazırla (Yönetmelik madde 30/2 ve 30/3).

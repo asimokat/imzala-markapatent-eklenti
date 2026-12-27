@@ -15,7 +15,7 @@ Bu skill; TÜRKPATENT Markalar, Tasarımlar ve Patent Dairesi Başkanlığına s
 - Bültenin **resmî yayım tarihini** (`GG/AA/YYYY`),
 - 6769 sayılı SMK uyarınca **itirazın son gününü** (tatil kaydırması dahil) doğrula ve dilekçenin "Süresinde İtiraz" bölümüne bülten sayısı ve yayım tarihiyle birlikte yaz.
 - Bülten kaydındaki SMK madde numarasını dilekçeye aktarmadan önce `mevzuat_getir` ile kanun metninden teyit et; ikisi farklıysa kanun metnini esas al.
-- Kayıt bir sicil işlemi ilanıysa (devir, yenileme, lisans ve benzeri) itiraz süresi yoktur. Patentte önce bültendeki ilan türünü oku; Avrupa patentinde itiraz Avrupa Patent Ofisine yapılır (`references/patent-itiraz-iskeleti.md`, 1. bölüm). Başvuru 10.01.2017'den önceye dayanıyorsa SMK Geçici madde 1'i `mevzuat_getir` ile oku ve hangi mevzuatın uygulandığını belirlemeden dilekçeyi yazma.
+- Kayıt bir sicil işlemi ilanıysa (devir, yenileme, lisans ve benzeri) itiraz süresi yoktur. Patentte önce bültendeki ilan türünü oku; Avrupa patentinde itiraz Avrupa Patent Ofisine yapılır (`references/patent-itiraz-iskeleti.md`, 1. bölüm). Başvuru 10/01/2017'den önceye dayanıyorsa SMK Geçici madde 1'i `mevzuat_getir` ile oku ve hangi mevzuatın uygulandığını belirlemeden dilekçeyi yazma.
 
 Karara itirazda ve davada süre bildirim tarihinden işler. `sure_hesapla` aracını `sure="2 ay"` ve `usuli_rejim="idari"` ile çağır; `hmk` rejimi adli tatilde süreyi uzatır, bu uzatma TÜRKPATENT itirazında ve YİDK kararının iptali davasında uygulanmaz.
 

@@ -24,24 +24,9 @@
 - `mal-hizmet-ve-kullanim-defi`: WIPO MGS uyumlu Türkçe Nice mal ve hizmet listesi hazırlığı ile SMK madde 9 ve madde 19/2 ciddi kullanım def'i denetimi: beş yıl hesabı, delil kontrol listesi ve mal/hizmet düzeyinde kısmi kullanım tablosu.
 - `yayina-ve-yidka-itiraz`: TÜRKPATENT nezdinde marka, tasarım, patent ve coğrafi işaret itirazı, itiraza karşı görüş, YİDK (Yeniden İnceleme ve Değerlendirme Kurulu) itirazı ve FSHHM'de YİDK kararının iptali ve hükümsüzlük davası dilekçesi yazım kuralları.
 
-## Kurulum
-
-Claude Code 2.1.275 ve sonrasında tek satır yeter:
-
-```text
-/plugin install imzala-markapatent --marketplace asimokat/imzala-markapatent-eklenti
-```
-
-Daha eski sürümde önce depo eklenir, sonra eklenti kurulur:
-
-```text
-/plugin marketplace add asimokat/imzala-markapatent-eklenti
-/plugin install imzala-markapatent@imzala-markapatent
-```
-
 ## Veri Güvenliği ve Gizlilik
 
-- Uzak imzala MCP sunucusu üzerinden çalışır; yerel sunucu ve çalıştırılabilir program içermez, yalnız Markdown, JSON ve bir simge dosyasından oluşur. Her kullanıcı kendi imzala hesabıyla çalışır.
+- Uzak imzala MCP sunucusu üzerinden çalışır; yerel sunucu ve çalıştırılabilir program içermez, yalnız Markdown ve JSON dosyalarından oluşur. Her kullanıcı kendi imzala hesabıyla çalışır.
 - Arama ve okuma aletleri arşive veri yazmaz; arama sorgularının metni sunucuda saklanmaz.
 - Privacy policy / gizlilik bildirimi: [Privacy policy](https://imzala.net/api-gizlilik)
 

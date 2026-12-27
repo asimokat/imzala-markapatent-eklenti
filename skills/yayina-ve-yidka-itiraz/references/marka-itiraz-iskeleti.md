@@ -116,7 +116,7 @@ Kurum formunda makam adı farklı yazılıyorsa formdaki adı kullan.
 
 Görevli ve yetkili mahkeme Ankara Fikrî ve Sınaî Haklar Hukuk Mahkemesidir (SMK madde 156/2, 5000 sayılı Kanun madde 15/C).
 
-**Süre uyarısı.** İki aylık dava süresi adli tatilde **uzamaz** kabul edilerek hesaplanır. Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi, bu sürenin 6100 sayılı HMK'nın tayin ettiği bir süre olmadığını ve adli tatil hükümlerinin uygulanmayacağını kabul etmiş; Yargıtay 11. Hukuk Dairesi bu kararı 27.06.2024 tarihli ve 2023/2846 E., 2024/5313 K. sayılı kararıyla onamıştır. `sure_hesapla` aracını `usuli_rejim="idari"` ile çağır; `hmk` yazılırsa adli tatile rastlayan son gün ileri kayar ve geç bir tarih çıkar.
+**Süre uyarısı.** İki aylık dava süresi adli tatilde **uzamaz** kabul edilerek hesaplanır. Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi, bu sürenin 6100 sayılı HMK'nın tayin ettiği bir süre olmadığını ve adli tatil hükümlerinin uygulanmayacağını kabul etmiş; Yargıtay 11. Hukuk Dairesi bu kararı 27/06/2024 tarihli ve 2023/2846 E., 2024/5313 K. sayılı kararıyla onamıştır. `sure_hesapla` aracını `usuli_rejim="idari"` ile çağır; `hmk` yazılırsa adli tatile rastlayan son gün ileri kayar ve geç bir tarih çıkar.
 
 > **ANKARA [ ]. FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİNE**
 >

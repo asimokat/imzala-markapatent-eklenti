@@ -5,7 +5,7 @@ Patentte üçüncü kişi itirazı **patentin verilmesi kararının** Bültende 
 - Metin kutularındaki köşeli parantezler doldurulmadan teslim edilmez. Bilinmeyen bilgi uydurulmaz, kullanıcıya sorulur.
 - Kutulardaki metne `imzala` adı, belge kimliği ya da dış kaynak kaydı yazılmaz; yalnız resmî künye kalır.
 - Madde numaralarını ve süreleri teslimden önce `mevzuat_getir` ile (6769 sayılı SMK ve Sınai Mülkiyet Kanununun Uygulanmasına Dair Yönetmelik) bir kez daha oku. Bülten aracının çıktısındaki madde numarası bu metinden farklıysa kanun metnini esas al.
-- Teslimden önce `marka-itiraz-iskeleti.md` dosyasının 7. bölümündeki kontrol listesini bu itiraza uyarlayarak çalıştır.
+- Teslimden önce `references/marka-itiraz-iskeleti.md` dosyasının 7. bölümündeki kontrol listesini bu itiraza uyarlayarak çalıştır.
 
 ## 1. Süre ve usul tablosu
 
@@ -24,12 +24,12 @@ Patentte üçüncü kişi itirazı **patentin verilmesi kararının** Bültende 
 
 - Ücret ödenmez ya da itiraz Yönetmelik madde 105/2'deki unsurları taşımazsa itiraz yapılmamış sayılır.
 - Kurulun SMK madde 99 uyarınca verdiği karara SMK madde 100 kapsamında yeniden itiraz edilemez (Yönetmelik madde 105/10); sonraki yol davadır.
-- **Geçiş kuralı:** Önce hangi mevzuatın uygulandığını belirle. Ulusal başvuruda başvuru tarihine, uluslararası ya da bölgesel başvuruda ulusal aşamaya giriş tarihine bakılır (SMK Geçici madde 1/2). 10.01.2017'den sonra ulusal aşamaya giren uluslararası başvuru SMK'ya tabidir. Tarih bilinmiyorsa kullanıcıya sor, cevap gelene kadar altı aylık son günü ihtiyati gün olarak yaz ve bu günün yalnız SMK'ya tabi patentte geçerli olduğunu belirt.
+- **Geçiş kuralı:** Önce hangi mevzuatın uygulandığını belirle. Ulusal başvuruda başvuru tarihine, uluslararası ya da bölgesel başvuruda ulusal aşamaya giriş tarihine bakılır (SMK Geçici madde 1/2). 10/01/2017'den sonra ulusal aşamaya giren uluslararası başvuru SMK'ya tabidir. Tarih bilinmiyorsa kullanıcıya sor, cevap gelene kadar altı aylık son günü ihtiyati gün olarak yaz ve bu günün yalnız SMK'ya tabi patentte geçerli olduğunu belirt.
 - **Eski mevzuata tabi patent:** İncelenerek verilen patentte üçüncü kişinin altı aylık itiraz süresi verilme kararından değil, araştırma raporunun yayımından işler (551 sayılı KHK madde 62). Raporun yayım tarihini sor. Süre geçmişse itiraz dilekçesi yazma, hükümsüzlük davasını değerlendir; hükümsüzlükte de başvuru tarihindeki mevzuat uygulanır (SMK Geçici madde 1/2).
 - **İlan türü:** Patent Bülteninin dizini her başvuru numarasının yanına ilan türünü yazar. Altı aylık süreyi yalnız "Verilen Patent / Faydalı Model İlanı (6769 SMK)" başlatır, o da patent için. "(Mülga 551 KHK)" yazan patentte madde 99 uygulanmaz (SMK Geçici madde 1/4). "Kesinleşen Patent Verilme Kararının İlanı" itiraz süresi bittikten sonra yapılır (SMK madde 99/3).
 - **Avrupa patenti:** "Avrupa Patent Fasiküllerinin İlanı" Türkçe çevirinin yayımıdır (12152 sayılı Yönetmelik madde 13); SMK madde 99/1 süresini başlatmaz. Bu ilana dayanarak Kuruma itiraz dilekçesi yazma; dokuz aylık süreyi verilme ilanının Avrupa Patent Bülteninde yayımlandığı günden hesapla. Son günü Türk resmî tatili değil, Avrupa Patent Ofisinin kapalı günleri uzatır (Sözleşmenin Uygulama Yönetmeliği kural 134/1). İlan tarihi bilinmiyorsa kullanıcıya sor. Çeviri süresinde sunulmazsa Avrupa patenti Türkiye'de başından beri geçersiz sayılır (12152 sayılı Yönetmelik madde 12 ve 14).
 - İnceleme talebinin son günü bülten tarihinden hesaplanmaz. Bildirim tarihini kullanıcıya sor.
-- Dava süresindeki adli tatil uyarısı için `marka-itiraz-iskeleti.md` dosyasının 6. bölümüne bak; aynı kural geçerlidir.
+- Dava süresindeki adli tatil uyarısı için `references/marka-itiraz-iskeleti.md` dosyasının 6. bölümüne bak; aynı kural geçerlidir.
 
 ## 2. İtiraz gerekçeleri
 

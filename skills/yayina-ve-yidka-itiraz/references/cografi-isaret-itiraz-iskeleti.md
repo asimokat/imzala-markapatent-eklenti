@@ -3,7 +3,7 @@
 - Metin kutularındaki köşeli parantezler doldurulmadan teslim edilmez. Bilinmeyen bilgi uydurulmaz, kullanıcıya sorulur.
 - Kutulardaki metne `imzala` adı, belge kimliği ya da dış kaynak kaydı yazılmaz; yalnız resmî künye kalır.
 - Madde numaralarını ve süreleri teslimden önce `mevzuat_getir` ile (6769 sayılı SMK ve Sınai Mülkiyet Kanununun Uygulanmasına Dair Yönetmelik) bir kez daha oku. Bülten aracının çıktısındaki madde numarası bu metinden farklıysa kanun metnini esas al.
-- Teslimden önce `marka-itiraz-iskeleti.md` dosyasının 7. bölümündeki kontrol listesini bu itiraza uyarlayarak çalıştır.
+- Teslimden önce `references/marka-itiraz-iskeleti.md` dosyasının 7. bölümündeki kontrol listesini bu itiraza uyarlayarak çalıştır.
 
 ## 1. Süre ve usul tablosu
 

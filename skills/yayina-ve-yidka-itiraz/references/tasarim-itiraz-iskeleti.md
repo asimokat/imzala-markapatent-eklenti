@@ -5,7 +5,7 @@ Tasarımda üçüncü kişi itirazı başvuruya değil **tescilin yayımına** y
 - Metin kutularındaki köşeli parantezler doldurulmadan teslim edilmez. Bilinmeyen bilgi uydurulmaz, kullanıcıya sorulur.
 - Kutulardaki metne `imzala` adı, belge kimliği ya da dış kaynak kaydı yazılmaz; yalnız resmî künye kalır.
 - Madde numaralarını ve süreleri teslimden önce `mevzuat_getir` ile (6769 sayılı SMK ve Sınai Mülkiyet Kanununun Uygulanmasına Dair Yönetmelik) bir kez daha oku. Bülten aracının çıktısındaki madde numarası bu metinden farklıysa kanun metnini esas al.
-- Teslimden önce `marka-itiraz-iskeleti.md` dosyasının 7. bölümündeki kontrol listesini bu itiraza uyarlayarak çalıştır.
+- Teslimden önce `references/marka-itiraz-iskeleti.md` dosyasının 7. bölümündeki kontrol listesini bu itiraza uyarlayarak çalıştır.
 
 ## 1. Süre ve usul tablosu
 
@@ -20,7 +20,7 @@ Tasarımda üçüncü kişi itirazı başvuruya değil **tescilin yayımına** y
 | Kurul kararının iptali davası | Karardan zarar gören taraf | Bildirimden **2 ay** | 5000 sayılı Kanun madde 15/C |
 
 - Gerekçe ve ücret bilgisi süre içinde sunulmazsa itiraz yapılmamış sayılır (SMK madde 67/3, Yönetmelik madde 64/8).
-- Dava süresindeki adli tatil uyarısı için `marka-itiraz-iskeleti.md` dosyasının 6. bölümüne bak; aynı kural geçerlidir.
+- Dava süresindeki adli tatil uyarısı için `references/marka-itiraz-iskeleti.md` dosyasının 6. bölümüne bak; aynı kural geçerlidir.
 
 ## 2. İtiraz gerekçeleri
 
