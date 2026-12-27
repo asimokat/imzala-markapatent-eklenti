@@ -9,7 +9,7 @@
 
 | İşlem | Kim yapar | Süre | Dayanak |
 |---|---|---|---|
-| Yayıma itiraz | Üçüncü kişiler veya SMK madde 48 kapsamında önceki tarihli hak sahibi | Yayımdan **3 ay** | SMK madde 40/2, Yönetmelik madde 39/2 |
+| Yayıma itiraz | 3. kişiler veya SMK madde 48 kapsamında önceki tarihli hak sahibi | Yayımdan **3 ay** | SMK madde 40/2, Yönetmelik madde 39/2 |
 | İtiraza karşı görüş | Başvuru yapan | Tebliğden **1 ay** | Yönetmelik madde 39/4 |
 | Ret kararına itiraz | Başvuru yapan | Bildirimden **2 ay** | SMK madde 40/1, Yönetmelik madde 39/1 |
 | Kurul kararının iptali davası | Karardan zarar gören taraf | Bildirimden **2 ay** | 5000 sayılı Kanun madde 15/C |

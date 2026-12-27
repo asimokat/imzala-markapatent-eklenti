@@ -1,6 +1,6 @@
 # Tasarım: Tescile İtiraz ve Karara İtiraz İskeletleri
 
-Tasarımda üçüncü kişi itirazı başvuruya değil **tescilin yayımına** yöneltilir ve doğrudan Kurulca incelenir. İtiraz kabul edilirse tescil hükümsüz kılınır.
+Tasarımda 3. kişi itirazı başvuruya değil **tescilin yayımına** yöneltilir ve doğrudan Kurulca incelenir. İtiraz kabul edilirse tescil hükümsüz kılınır.
 
 - Metin kutularındaki köşeli parantezler doldurulmadan teslim edilmez. Bilinmeyen bilgi uydurulmaz, kullanıcıya sorulur.
 - Kutulardaki metne `imzala` adı, belge kimliği ya da dış kaynak kaydı yazılmaz; yalnız resmî künye kalır.
@@ -11,7 +11,7 @@ Tasarımda üçüncü kişi itirazı başvuruya değil **tescilin yayımına** y
 
 | İşlem | Kim yapar | Süre | Dayanak |
 |---|---|---|---|
-| Tescile itiraz | Üçüncü kişiler | Tescilin yayımından **3 ay** | SMK madde 67/2, Yönetmelik madde 64/3 |
+| Tescile itiraz | 3. kişiler | Tescilin yayımından **3 ay** | SMK madde 67/2, Yönetmelik madde 64/3 |
 | İtiraza karşı görüş | Tasarım sahibi | Bildirimden **1 ay** | Yönetmelik madde 65/3 |
 | Kurulun itiraz sahibinden istediği ek bilgi ve belge | İtiraz sahibi | Bildirimden **1 ay** | SMK madde 68/3, Yönetmelik madde 65/3 |
 | Kurulun istediği başka bilgi, belge veya ürün numunesi | Taraflar | Kurul yazısındaki süre | Yönetmelik madde 65/1 |
@@ -36,7 +36,7 @@ Yalnız kanunda sayılan gerekçeler ileri sürülebilir (SMK madde 67/2):
 | Kötüniyet | 67/2 | Önceki ilişki, kopyalama, seri başvuru |
 | Fikrî mülkiyet hakkının yetkisiz kullanımı | 67/2 | Önceki tarihli marka, tasarım veya eser hakkı |
 
-**Hoşgörü süresi kontrolü.** Kamuya sunma; tasarımcı, halefi, onların izniyle üçüncü kişi tarafından ya da bu kişilerle ilişkinin kötüye kullanılması sonucu, başvuru veya rüçhan tarihinden önceki on iki ay içinde yapılmışsa yeniliği ve ayırt ediciliği etkilemez (SMK madde 57/2). İtirazdan önce delildeki açıklamayı kimin, hangi tarihte yaptığını kontrol et.
+**Hoşgörü süresi kontrolü.** Kamuya sunma; tasarımcı, halefi, onların izniyle 3. kişi tarafından ya da bu kişilerle ilişkinin kötüye kullanılması sonucu, başvuru veya rüçhan tarihinden önceki on iki ay içinde yapılmışsa yeniliği ve ayırt ediciliği etkilemez (SMK madde 57/2). İtirazdan önce delildeki açıklamayı kimin, hangi tarihte yaptığını kontrol et.
 
 **Birleşik ürün parçası kontrolü.** Birleşik ürünün parçası yönünden, normal kullanımda görünür olma şartını SMK madde 56/2 metninden oku.
 

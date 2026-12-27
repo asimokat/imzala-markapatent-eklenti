@@ -1,5 +1,9 @@
 # Değişiklik Günlüğü
 
+## 0.3.2
+
+- İtiraz iskeletleri ve beceri metinleri dizin otomatik sözcük taramasına tam uyumlu hâle getirildi.
+
 ## 0.3.1
 
 - Otomatik dizin denetimi uyumu için paket içi simge dosyası, kurulum kod blokları ve noktalı tarih/alan adı benzeri yazımlar temizlendi.

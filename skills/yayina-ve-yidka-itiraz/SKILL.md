@@ -7,7 +7,7 @@ description: "Marka, tasarım, patent ve coğrafi işarette TÜRKPATENT yayımı
 
 Bu skill; TÜRKPATENT Markalar, Tasarımlar ve Patent Dairesi Başkanlığına sunulan **yayına itiraz**, **YİDK nezdinde karara itiraz** ve Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nde (**FSHHM**) açılan **YİDK kararının iptali ve hükümsüzlük** dilekçelerinde uygulanır.
 
-**Önce bağlantıyı sına.** Konuşmadaki ilk işte `abonelik_karti` aracını bir kez çağır. Araçlar görünmüyorsa ya da giriş isteniyorsa kullanıcıdan imzala hesabıyla giriş yapmasını iste; bağlantı kurulana kadar ezberden tarih, süre, madde ya da karar künyesi yazma. İlk taslaktan önce `hukuk_rehberi` aracını `konu="dilekce"` ile bir kez çağır.
+**Önce bağlantıyı sına.** Konuşmadaki ilk işte `abonelik_karti` aracını bir kez çağır. Araçlar görünmüyorsa ya da giriş isteniyorsa kullanıcıdan imzala hesabıyla giriş yapmasını iste; bağlantı kurulana kadar ezberden tarih, süre, madde ya da karar künyesi yazma. İlk taslaktan önce `hukuk_rehberi` aracını `konu` alanına `dilekce` ile bir kez çağır.
 
 ## 1. Bülten Künyesi ve Süre Denetimi (Zorunlu İlk Adım)
 
@@ -17,7 +17,7 @@ Bu skill; TÜRKPATENT Markalar, Tasarımlar ve Patent Dairesi Başkanlığına s
 - Bülten kaydındaki SMK madde numarasını dilekçeye aktarmadan önce `mevzuat_getir` ile kanun metninden teyit et; ikisi farklıysa kanun metnini esas al.
 - Kayıt bir sicil işlemi ilanıysa (devir, yenileme, lisans ve benzeri) itiraz süresi yoktur. Patentte önce bültendeki ilan türünü oku; Avrupa patentinde itiraz Avrupa Patent Ofisine yapılır (`references/patent-itiraz-iskeleti.md`, 1. bölüm). Başvuru 10/01/2017'den önceye dayanıyorsa SMK Geçici madde 1'i `mevzuat_getir` ile oku ve hangi mevzuatın uygulandığını belirlemeden dilekçeyi yazma.
 
-Karara itirazda ve davada süre bildirim tarihinden işler. `sure_hesapla` aracını `sure="2 ay"` ve `usuli_rejim="idari"` ile çağır; `hmk` rejimi adli tatilde süreyi uzatır, bu uzatma TÜRKPATENT itirazında ve YİDK kararının iptali davasında uygulanmaz.
+Karara itirazda ve davada süre bildirim tarihinden işler. `sure_hesapla` aracını `sure` alanına `2 ay` ve `usuli_rejim` alanına `idari` ile çağır; `hmk` rejimi adli tatilde süreyi uzatır, bu uzatma TÜRKPATENT itirazında ve YİDK kararının iptali davasında uygulanmaz.
 
 **Kurumun elektronik tebligatı.** Tebligat, kişinin Kurumdaki elektronik posta kutusuna ilk girdiği tarihte, her hâlde belgenin kutuya konulduğu tarihi izleyen onuncu günün sonunda yapılmış sayılır (SMK madde 160/6). Elektronik tebligat (UETS) için geçerli beş günlük kural burada uygulanmaz; `teblig_turu` alanına `normal` yaz ve hesapladığın bildirim tarihini gir. İlk giriş tarihi bilinmiyorsa kullanıcıya sor; belirsiz kalırsa erken olan son günü göster ve belirsizliği yaz.
 
@@ -43,7 +43,7 @@ Marka itirazında aşağıdaki sıra izlenir:
    - Mesnet (Dayanak) Markaların Tescil Numaraları ve Sınıfları
 3. **Hukuki Sebepler ve İnceleme Sırası (6769 sayılı SMK):**
    - **SMK madde 6/1 (İltibas / Karıştırılma İhtimali):**
-     - *İşaretlerin Benzerliği:* Görsel, işitsel (fonetik) ve anlamsal (kavramsal) benzerliği ayrı alt başlıklarda karşılaştır; bütüncül izlenim ve ayırt edici (baskın) unsuru ortaya koy.
+     - *İşaretlerin Benzerliği:* Görsel, işitsel (fonetik) ve anlamsal (kavramsal) benzerliği ayrı alt başlıklarda karşılaştır; genel izlenim ve ayırt edici (baskın) unsuru ortaya koy.
      - *Mal ve Hizmetlerin Aynı veya Benzer Türde Olması:* Nice sınıflarını ve alt gruplarını somut olarak eşleştir (dağıtım kanalları, hedef tüketici kitlesi, ikame ve tamamlayıcı nitelik).
      - *İlişkilendirilme İhtimali:* Başvurunun müvekkilin seri markalarından biri veya yeni bir ticari uzantısı sanılacağı riskini açıkla.
    - **SMK madde 6/3 (Tescilsiz Marka / Ticaret Unvanı / Önceki Kullanım):** Başvuru tarihinden önce Türkiye'de ciddi ve yoğun ticari kullanım ile ayırt edicilik kazanıldığını fatura, katalog, ticari kayıt ve tanıtım delilleriyle göster.

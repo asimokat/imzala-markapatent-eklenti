@@ -46,7 +46,7 @@ Yönetmelik madde 30 delilin kullanımın **niteliğini, yerini, zamanını, kap
 - Kurumun verdiği bir aylık süre geçtikten sonra sunulan delil dikkate alınmaz (Yönetmelik madde 30/4). Delil daha itiraz formuyla birlikte de sunulabilir (Yönetmelik madde 29/6).
 - Yabancı dildeki belgenin yeminli tercüman onaylı Türkçe tercümesini baştan ekle; Kurum isterse verdiği sürede sunulmayan tercümenin belgesi dikkate alınmaz (Yönetmelik madde 30/4).
 
-**Kullanım sayılan hâller (SMK madde 9/2 ve 9/3):** markanın ayırt edici karakteri değişmeden farklı unsurlarla kullanılması, markanın yalnız ihracat amacıyla mal veya ambalajda kullanılması, marka sahibinin izniyle üçüncü kişinin kullanması. İzinli kullanımda lisans ya da distribütörlük belgesini ekle.
+**Kullanım sayılan hâller (SMK madde 9/2 ve 9/3):** markanın ayırt edici karakteri değişmeden farklı unsurlarla kullanılması, markanın yalnız ihracat amacıyla mal veya ambalajda kullanılması, marka sahibinin izniyle 3. kişinin kullanması. İzinli kullanımda lisans ya da distribütörlük belgesini ekle.
 
 **Haklı sebep.** Kullanılmamaya haklı sebep gösteriliyorsa sebebi, süresini ve belgesini ayrı başlıkta yaz; ölçütü güncel Yargıtay 11. Hukuk Dairesi kararından `karar_getir` ile oku.
 
