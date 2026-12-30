@@ -1,5 +1,9 @@
 # Değişiklik Günlüğü
 
+## 0.3.3
+
+- Çoklu marka portföyü ile sicilde kayıtlı sahip ve vekil portföyünü Marka, Coğrafi İşaret ve Tasarım bültenleriyle 6 kriterde karşılaştıran `turkpatent_bulten_tarama` aracı kapsam ve araştırma becerisine bağlandı.
+
 ## 0.3.2
 
 - İtiraz iskeletleri ve beceri metinleri dizin otomatik sözcük taramasına tam uyumlu hâle getirildi.
